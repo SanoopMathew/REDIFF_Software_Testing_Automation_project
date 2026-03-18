@@ -12,6 +12,7 @@ The framework is built using Selenium WebDriver, Maven, TestNG, and follows the 
 - Navigation validation using assertions
 - TestNG assertions
 - Maven dependency management
+- Implemented Data-Driven Testing using Excel (Apache POI) to automate login functionality with multiple datasets.
 
 ## Tools & Technologies
 - Java

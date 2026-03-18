@@ -1,121 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="3" failed="1" skipped="0">
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-10T11:07:15 IST" name="Suite" finished-at="2026-02-10T11:08:17 IST" duration-ms="62536">
+  <suite started-at="2026-03-18T11:55:04 IST" name="Suite" finished-at="2026-03-18T11:55:55 IST" duration-ms="50032">
     <groups>
     </groups>
-    <test started-at="2026-02-10T11:07:15 IST" name="edgeTest" finished-at="2026-02-10T11:08:13 IST" duration-ms="58524">
+    <test started-at="2026-03-18T11:55:04 IST" name="Test" finished-at="2026-03-18T11:55:55 IST" duration-ms="50032">
       <class name="rediff_tests.rediff_test_Signin">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:rediff_tests.rediff_test_Signin@6be968ce]" started-at="2026-02-10T11:07:15 IST" name="setup" finished-at="2026-02-10T11:07:24 IST" duration-ms="9878" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[edge]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="signIn()[pri:0, instance:rediff_tests.rediff_test_Signin@6be968ce]" started-at="2026-02-10T11:07:25 IST" name="signIn" finished-at="2026-02-10T11:07:33 IST" duration-ms="8905" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- signIn -->
-        <test-method is-config="true" signature="afterTest()[pri:0, instance:rediff_tests.rediff_test_Signin@6be968ce]" started-at="2026-02-10T11:08:12 IST" name="afterTest" finished-at="2026-02-10T11:08:13 IST" duration-ms="725" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- afterTest -->
-      </class> <!-- rediff_tests.rediff_test_Signin -->
-      <class name="rediff_tests.RedIff_Test_createAccount">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:rediff_tests.RedIff_Test_createAccount@7c37508a]" started-at="2026-02-10T11:07:33 IST" name="setup" finished-at="2026-02-10T11:07:42 IST" duration-ms="8877" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[edge]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setup -->
-        <test-method signature="createAccount()[pri:0, instance:rediff_tests.RedIff_Test_createAccount@7c37508a]" started-at="2026-02-10T11:07:42 IST" name="createAccount" finished-at="2026-02-10T11:08:07 IST" duration-ms="24202" status="FAIL">
-          <exception class="org.openqa.selenium.ElementClickInterceptedException">
-            <message>
-              <![CDATA[element click intercepted: Element is not clickable at point (667, 854)
-  (Session info: MicrosoftEdge=144.0.3719.115)
-Build info: version: '4.40.0', revision: 'b3333f1'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [1f69dad41fc4b5df19471cf82142c0c6, clickElement {id=f.218EC6EF60711D90606DCC301260F7A9.d.91AD3E8F6AC79E4FA59FE1D944AD8828.e.136}]
-Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.115, fedcm:accounts: true, goog:processID: 36604, ms:edgeOptions: {debuggerAddress: localhost:60846}, msedge: {msedgedriverVersion: 144.0.3719.115 (4ee501a4f64..., userDataDir: C:\Users\sanoo\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60846/devtoo..., se:cdpVersion: 144.0.3719.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[EdgeDriver: MicrosoftEdge on windows (1f69dad41fc4b5df19471cf82142c0c6)] -> xpath: /html/body/div[2]/div[2]/form/div/div[20]/input]
-Session ID: 1f69dad41fc4b5df19471cf82142c0c6]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element is not clickable at point (667, 854)
-  (Session info: MicrosoftEdge=144.0.3719.115)
-Build info: version: '4.40.0', revision: 'b3333f1'
-System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
-Driver info: org.openqa.selenium.edge.EdgeDriver
-Command: [1f69dad41fc4b5df19471cf82142c0c6, clickElement {id=f.218EC6EF60711D90606DCC301260F7A9.d.91AD3E8F6AC79E4FA59FE1D944AD8828.e.136}]
-Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 144.0.3719.115, fedcm:accounts: true, goog:processID: 36604, ms:edgeOptions: {debuggerAddress: localhost:60846}, msedge: {msedgedriverVersion: 144.0.3719.115 (4ee501a4f64..., userDataDir: C:\Users\sanoo\AppData\Loca...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60846/devtoo..., se:cdpVersion: 144.0.3719.115, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[EdgeDriver: MicrosoftEdge on windows (1f69dad41fc4b5df19471cf82142c0c6)] -> xpath: /html/body/div[2]/div[2]/form/div/div[20]/input]
-Session ID: 1f69dad41fc4b5df19471cf82142c0c6
-at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
-at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
-at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
-at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
-at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
-at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
-at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:76)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
-at jdk.proxy2/jdk.proxy2.$Proxy13.click(Unknown Source)
-at rediff_pages.CreateAccount_page.submitBtnn(CreateAccount_page.java:105)
-at rediff_tests.RedIff_Test_createAccount.createAccount(RedIff_Test_createAccount.java:33)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:744)
-at org.testng.TestRunner.run(TestRunner.java:616)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
-at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
-at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
-at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
-at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
-at java.base/java.lang.Thread.run(Thread.java:840)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.openqa.selenium.ElementClickInterceptedException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- createAccount -->
-        <test-method is-config="true" signature="afterTest()[pri:0, instance:rediff_tests.RedIff_Test_createAccount@7c37508a]" started-at="2026-02-10T11:08:07 IST" name="afterTest" finished-at="2026-02-10T11:08:12 IST" duration-ms="5786" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- afterTest -->
-      </class> <!-- rediff_tests.RedIff_Test_createAccount -->
-    </test> <!-- edgeTest -->
-    <test started-at="2026-02-10T11:07:15 IST" name="chromeTest" finished-at="2026-02-10T11:08:17 IST" duration-ms="62536">
-      <class name="rediff_tests.rediff_test_Signin">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:rediff_tests.rediff_test_Signin@74d1dc36]" started-at="2026-02-10T11:07:15 IST" name="setup" finished-at="2026-02-10T11:07:27 IST" duration-ms="12177" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:rediff_tests.rediff_test_Signin@548d708a]" started-at="2026-03-18T11:55:05 IST" name="setup" finished-at="2026-03-18T11:55:12 IST" duration-ms="7026" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -126,17 +18,17 @@ at java.base/java.lang.Thread.run(Thread.java:840)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="signIn()[pri:0, instance:rediff_tests.rediff_test_Signin@74d1dc36]" started-at="2026-02-10T11:07:27 IST" name="signIn" finished-at="2026-02-10T11:07:35 IST" duration-ms="7748" status="PASS">
+        <test-method signature="signIn()[pri:0, instance:rediff_tests.rediff_test_Signin@548d708a]" started-at="2026-03-18T11:55:12 IST" name="signIn" finished-at="2026-03-18T11:55:39 IST" duration-ms="26901" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- signIn -->
-        <test-method is-config="true" signature="afterTest()[pri:0, instance:rediff_tests.rediff_test_Signin@74d1dc36]" started-at="2026-02-10T11:08:16 IST" name="afterTest" finished-at="2026-02-10T11:08:17 IST" duration-ms="1425" status="PASS">
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:rediff_tests.rediff_test_Signin@548d708a]" started-at="2026-03-18T11:55:54 IST" name="afterTest" finished-at="2026-03-18T11:55:55 IST" duration-ms="469" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterTest -->
       </class> <!-- rediff_tests.rediff_test_Signin -->
       <class name="rediff_tests.RedIff_Test_createAccount">
-        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:rediff_tests.RedIff_Test_createAccount@795509d9]" started-at="2026-02-10T11:07:35 IST" name="setup" finished-at="2026-02-10T11:07:47 IST" duration-ms="12753" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:rediff_tests.RedIff_Test_createAccount@7bba5817]" started-at="2026-03-18T11:55:39 IST" name="setup" finished-at="2026-03-18T11:55:45 IST" duration-ms="5932" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -147,15 +39,15 @@ at java.base/java.lang.Thread.run(Thread.java:840)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="createAccount()[pri:0, instance:rediff_tests.RedIff_Test_createAccount@795509d9]" started-at="2026-02-10T11:07:47 IST" name="createAccount" finished-at="2026-02-10T11:08:15 IST" duration-ms="27442" status="PASS">
+        <test-method signature="createAccount()[pri:0, instance:rediff_tests.RedIff_Test_createAccount@7bba5817]" started-at="2026-03-18T11:55:45 IST" name="createAccount" finished-at="2026-03-18T11:55:54 IST" duration-ms="9276" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createAccount -->
-        <test-method is-config="true" signature="afterTest()[pri:0, instance:rediff_tests.RedIff_Test_createAccount@795509d9]" started-at="2026-02-10T11:08:15 IST" name="afterTest" finished-at="2026-02-10T11:08:16 IST" duration-ms="947" status="PASS">
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:rediff_tests.RedIff_Test_createAccount@7bba5817]" started-at="2026-03-18T11:55:54 IST" name="afterTest" finished-at="2026-03-18T11:55:54 IST" duration-ms="227" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterTest -->
       </class> <!-- rediff_tests.RedIff_Test_createAccount -->
-    </test> <!-- chromeTest -->
+    </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>
